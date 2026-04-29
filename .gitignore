@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+*.env
+
+# Local logs and sensitive data
+google-backend/cookies_*.txt
+google-backend/credentials.txt
+*.log
+
+# Build outputs
+dist/
+build/
+
+# Zip files
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
